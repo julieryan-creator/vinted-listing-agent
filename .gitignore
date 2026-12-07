@@ -1,0 +1,8 @@
+# Rebuilt on every run
+items.json
+
+# Personal settings (copy config.example.json to config.json)
+config.json
+
+.DS_Store
+__pycache__/
